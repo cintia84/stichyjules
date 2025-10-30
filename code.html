@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CodeCraft Solutions</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#005A9C",
+              "background-light": "#F0F2F5",
+              "background-dark": "#101522",
+              "text-light-primary": "#1E293B",
+              "text-light-secondary": "#64748B",
+              "text-dark-primary": "#F8FAFC",
+              "text-dark-secondary": "#94A3B8",
+              "card-light": "#FFFFFF",
+              "card-dark": "#1E293B",
+              "border-light": "#E2E8F0",
+              "border-dark": "#334155"
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-50 flex items-center bg-card-light/80 dark:bg-card-dark/80 backdrop-blur-sm p-4 justify-between border-b border-border-light dark:border-border-dark">
+<h1 class="text-text-light-primary dark:text-text-dark-primary text-lg font-bold leading-tight tracking-[-0.015em] flex-1">CodeCraft Solutions</h1>
+<button class="text-text-light-primary dark:text-text-dark-primary flex size-10 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="@container">
+<div class="@[480px]:p-4">
+<div class="flex min-h-[480px] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 items-start justify-end px-4 pb-10 @[480px]:px-10 @[480px]:rounded-xl" data-alt="Abstract blue and gray technological pattern" style='background-image: linear-gradient(rgba(0, 0, 0, 0.1) 0%, rgba(16, 21, 34, 0.7) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuAq9b1W3h7LrW3HpxfR6AffG3SsCTJb8fP2z6YQF_qMlRs1kIkHd2egXYFZd-YtBfGB83qqlVBr2VKJNYmWh0vueAlb5Dd1WAG6YCEIRnvhvklnFi3uqrf3DVKMBiEH0PMuU3fWwKYax45oINGgU0cL86j_wyzqb-rdJ7nUDZK7A7hRMZ1Z31ijvIrdXygrxccZXAjQfK1VXRxUvRvn9lbkmx1KbqzD8YaW-JN62G47lV6mMBMMytMEegC9_HYObY_dpHrbSP0FKHw");'>
+<div class="flex flex-col gap-2 text-left">
+<h2 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">
+                                Innovate and Transform Your Digital Landscape
+                            </h2>
+<p class="text-slate-200 text-sm font-normal leading-normal @[480px]:text-base @[480px]:font-normal @[480px]:leading-normal">
+                                CodeCraft Solutions empowers enterprises to achieve excellence through cutting-edge technology and expert consulting.
+                            </p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<span class="truncate">Schedule a Consultation</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-10">
+<h3 class="text-text-light-primary dark:text-text-dark-primary text-2xl font-bold leading-tight tracking-[-0.015em] px-4 pb-5 pt-5">Our Enterprise Services</h3>
+<div class="flex flex-col gap-4 px-4">
+<div class="flex flex-1 gap-4 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4 flex-col">
+<div class="text-primary">
+<span class="material-symbols-outlined text-3xl">cloud_sync</span>
+</div>
+<div class="flex flex-col gap-1">
+<h4 class="text-text-light-primary dark:text-text-dark-primary text-base font-bold leading-tight">Cloud &amp; DevOps</h4>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal">Scalable cloud infrastructure and streamlined development pipelines.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4 flex-col">
+<div class="text-primary">
+<span class="material-symbols-outlined text-3xl">security</span>
+</div>
+<div class="flex flex-col gap-1">
+<h4 class="text-text-light-primary dark:text-text-dark-primary text-base font-bold leading-tight">Cybersecurity</h4>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal">Protecting your digital assets with robust security protocols.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4 flex-col">
+<div class="text-primary">
+<span class="material-symbols-outlined text-3xl">psychology</span>
+</div>
+<div class="flex flex-col gap-1">
+<h4 class="text-text-light-primary dark:text-text-dark-primary text-base font-bold leading-tight">AI &amp; Machine Learning</h4>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal">Leveraging artificial intelligence to drive business growth and innovation.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Section -->
+<section class="py-10 px-4">
+<div class="flex flex-wrap gap-4">
+<div class="flex min-w-[158px] flex-1 flex-col items-center text-center gap-2 rounded-xl p-6 bg-card-light dark:bg-card-dark border border-border-light dark:border-border-dark">
+<p class="text-primary tracking-light text-4xl font-bold leading-tight">10+</p>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-base font-medium leading-normal">Years in Business</p>
+</div>
+<div class="flex min-w-[158px] flex-1 flex-col items-center text-center gap-2 rounded-xl p-6 bg-card-light dark:bg-card-dark border border-border-light dark:border-border-dark">
+<p class="text-primary tracking-light text-4xl font-bold leading-tight">150+</p>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-base font-medium leading-normal">Satisfied Clients</p>
+</div>
+<div class="flex min-w-[158px] flex-1 flex-col items-center text-center gap-2 rounded-xl p-6 bg-card-light dark:bg-card-dark border border-border-light dark:border-border-dark">
+<p class="text-primary tracking-light text-4xl font-bold leading-tight">500+</p>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-base font-medium leading-normal">Projects Delivered</p>
+</div>
+</div>
+</section>
+<!-- Team Section -->
+<section class="py-10">
+<h3 class="text-text-light-primary dark:text-text-dark-primary text-2xl font-bold leading-tight tracking-[-0.015em] px-4 pb-5 pt-5">Meet Our Experts</h3>
+<div class="flex overflow-x-auto space-x-4 px-4 pb-4" style="scrollbar-width: none; -ms-overflow-style: none;">
+<style>
+                        .hide-scrollbar::-webkit-scrollbar { display: none; }
+                    </style>
+<div class="flex flex-nowrap hide-scrollbar">
+<div class="flex-shrink-0 w-48 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark overflow-hidden mr-4">
+<img class="w-full h-48 object-cover" data-alt="Professional headshot of John Carter" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMJe5YZobBjECVvGP1DAp8N_KZgHtPbIcZq7GXZ0WCvz-a5IqzWBrkNtOnYYOA6aU-fsrOM16N0PDySv5raDJ_tDqYsckGWxzhR9wKp1DLnF5aFPTGdsaKyy2-aIYwRgFf8Q_wuAGx5xHx5aTvTwptI_H0NgaRce0dmJ9HYROh1R1wqAZtHq3XV-k1rDgIpCaOh2l7l6cEZFCJgbJfW1-hHvoL1cJ7mIxTccRuqRqAARqqwbSDa5_fnuJevDs8jxSTfSMEgkXmOMI"/>
+<div class="p-4">
+<h4 class="text-text-light-primary dark:text-text-dark-primary font-bold">John Carter</h4>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm">Lead Cloud Architect</p>
+</div>
+</div>
+<div class="flex-shrink-0 w-48 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark overflow-hidden mr-4">
+<img class="w-full h-48 object-cover" data-alt="Professional headshot of Sarah Jenkins" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfJrqtmNqf8mn82Jf4ZrH3qNoezIpdUxPiPLMeu3Qai_BPyDP_kAecj5-HqYlleRocV7lAjyLQFweGed5FKUPpd-UR49wsRRjE2bKxcfN4ah7f6RKety4WbofTd4P3nTpQcBS7UVMpiBsRUUTqtb97wAtzhy1OxZJdlTYjbxHK0Az29MVrG5g9PIjfpI5jIsHHq4Hv8KfQUWa02WHz1SlSar36hqREc6jh5ljlE3Xm0C5POVAQn5IpYFZP6U0TBIIvacE8aoZROXQ"/>
+<div class="p-4">
+<h4 class="text-text-light-primary dark:text-text-dark-primary font-bold">Sarah Jenkins</h4>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm">Cybersecurity Specialist</p>
+</div>
+</div>
+<div class="flex-shrink-0 w-48 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark overflow-hidden mr-4">
+<img class="w-full h-48 object-cover" data-alt="Professional headshot of Michael Chen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWdF85i6tddaD5CFIQ4wDrhPqlTt3jcEOGukRpYnqEmUCPJ7n7s5pNuJ1rwaVavI_d-oXebnNDd0aVQZ8tYFkmDwlQdfoQiGx0OPLqijs8nsvBGV80j4iqyMHvpoDbotJ6oXco_eZa9s_LPrGzzxlYP4_Uiodal1If0-z4os2qb0dYGBmt9MY4Z4uFYTkE4zHHkKfX5z12XchshnQ5SeESwdb79nC1e-urvn40mCE_dlm0tm82a8IZoGxopTCbatS4D21ujt55iVw"/>
+<div class="p-4">
+<h4 class="text-text-light-primary dark:text-text-dark-primary font-bold">Michael Chen</h4>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm">AI/ML Engineer</p>
+</div>
+</div>
+<div class="flex-shrink-0 w-48 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark overflow-hidden mr-4">
+<img class="w-full h-48 object-cover" data-alt="Professional headshot of Emily Davis" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKJif8H89p22DR6I5bIJ9Db9Nsb2bfSLA-YmjEV_bDAuBhry6no1oPZfn3b3G-U0uiqLDdGRg_eYWdJGOTaQjbbJmnfL0hp4tUS7gAOBcPv0JpaYZT_2vWh8-UKyc1rL4N8ik97-yFKUEeAVgen7lrIXgows94J1Q8o1m5iMBoc60In_m_puFJxbqye2tH1Xi4HcSh_SX0mKNA3pxUNMYsgQlNFpAFHHd1KqF_JuF7x3SZWy2ZIxtK-_oX6EeuCw1LevovHKPYW7E"/>
+<div class="p-4">
+<h4 class="text-text-light-primary dark:text-text-dark-primary font-bold">Emily Davis</h4>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm">Head of DevOps</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-card-light dark:bg-card-dark border-t border-border-light dark:border-border-dark mt-10 p-8 text-center">
+<div class="flex flex-col items-center gap-6">
+<h2 class="text-text-light-primary dark:text-text-dark-primary text-2xl font-bold leading-tight tracking-[-0.015em]">Ready to build the future?</h2>
+<button class="flex min-w-[84px] w-full max-w-xs cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<span class="truncate">Contact Sales</span>
+</button>
+<div class="text-text-light-secondary dark:text-text-dark-secondary text-xs">
+<p>© 2024 CodeCraft Solutions Inc. All rights reserved.</p>
+<div class="mt-2">
+<a class="underline" href="#">Privacy Policy</a>
+<span class="mx-2">|</span>
+<a class="underline" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body></html>
